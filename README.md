@@ -41,6 +41,13 @@ The STRATA **Monitor** tab, served from Windows at `http://127.0.0.1:18100/strat
 
 ![STRATA Monitor tab served at 127.0.0.1:18100/strata/#monitor, showing the model generating at 29.8 tokens/s with GPU, VRAM, power and CPU graphs](docs/images/strata-monitor.jpg)
 
+### Model, hardware and "Connect your tools"
+The STRATA settings page shows the loaded model (Inkling-2-Mini-SQ-20, engine 0.1.69, 131,072-token context, images on), the Kaggle hardware (2x Tesla T4, 31 GB RAM) and ready-made client addresses.
+
+![STRATA settings page: Model and engine, This PC (Tesla T4 x2, Xeon, 31 GB), and Connect your tools with the OpenAI and Anthropic base URLs](docs/images/strata-settings-connect.jpg)
+
+> **Note on the addresses in this screenshot.** STRATA prints the address of the page it is opened from, so it shows `http://127.0.0.1:18100/v1`. This Chat Manager does **not** serve `/v1` on port 18100 (it returns 404). In this setup use the SSH-forwarded STRATA endpoint **`http://127.0.0.1:18080/v1`** (or `http://127.0.0.1:18090/v1` with web tools) with your Kaggle API key. See [docs/OPENAI_API.md](docs/OPENAI_API.md).
+
 ## Never in this repo
 `api_key_view_command_for_me.txt`, `auth.json`, any `*.db`/`-wal`/`-shm`, database backups, `.venv`, logs. See `.gitignore` and [docs/SECURITY.md](docs/SECURITY.md).
 
