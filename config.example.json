@@ -1,0 +1,12 @@
+{
+  "_comment": "Reference only: values are passed as command-line flags to chat_manager/app.py serve. No secrets here. The API key is never stored in a file in this repo.",
+  "serve": {
+    "port": 18100,
+    "upstream_gateway": "http://127.0.0.1:18090",
+    "allow_admin_writes": false
+  },
+  "openai_compatible_base_url_from_pc": "http://127.0.0.1:18080/v1",
+  "openai_compatible_with_web_tools_from_pc": "http://127.0.0.1:18090/v1",
+  "kaggle_internal_only": {"strata": "127.0.0.1:8080", "web_tool_gateway": "127.0.0.1:8090"},
+  "api_key_source": "api_key_view_command_for_me.txt (local, git-ignored): one line `ssh <alias> cat <path>/api_key`; run by the server, output kept in memory only"
+}

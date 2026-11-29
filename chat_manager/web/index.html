@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STRATA Chat Manager</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="login" hidden>
+  <form id="login-form" autocomplete="on">
+    <h1>STRATA Chat Manager</h1>
+    <p id="login-note">Log in to open your saved conversations.</p>
+    <label for="login-password">Password</label>
+    <input id="login-password" type="password" autocomplete="current-password" maxlength="256" required>
+    <button id="login-btn" type="submit">Log in</button>
+    <div id="login-error" role="alert" hidden></div>
+  </form>
+</div>
+<div id="app" hidden>
+  <aside id="sidebar">
+    <div class="side-top">
+      <button id="new-btn" type="button">+ New conversation</button>
+      <form id="search-form" autocomplete="off">
+        <input id="search-input" type="search" placeholder="Search all messages" maxlength="200">
+      </form>
+    </div>
+    <div id="search-results" hidden></div>
+    <ul id="conv-list"></ul>
+  </aside>
+  <main id="main">
+    <header id="topbar">
+      <div id="title-wrap">
+        <span id="conv-title">No conversation selected</span>
+        <button id="rename-btn" type="button" hidden>Rename</button>
+      </div>
+      <div id="status">
+        <span class="dot" id="dot-db" title="database"></span><span id="status-db">database</span>
+        <span class="dot" id="dot-up" title="gateway / STRATA"></span><span id="status-up">gateway</span>
+        <button id="logout-btn" type="button">Log out</button>
+      </div>
+    </header>
+    <div id="banner" role="alert" hidden></div>
+    <div id="messages" aria-live="polite"></div>
+    <form id="composer" autocomplete="off">
+      <textarea id="input" rows="3" placeholder="Write a message (Ctrl+Enter to send)" disabled></textarea>
+      <button id="send-btn" type="submit" disabled>Send</button>
+    </form>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

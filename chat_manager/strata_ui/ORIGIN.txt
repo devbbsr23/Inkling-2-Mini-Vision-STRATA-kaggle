@@ -1,0 +1,4 @@
+Windows-served STRATA UI copy.
+Base: STRATA terminal 0.1.69 web/ exactly as backed up in ..\_backups\strata_ui_0.1.69_20261129\web (55 files, hashes verified against the Kaggle original).
+Changed: web/chatstore.js ONLY (replaced by strata_ui_shim/chatstore.js: saved chats live in the Windows SQLite database). Every other file is byte-identical to the backup.
+Verify: sha256sum -c MANIFEST.sha256 (from this folder). Compare with the backup: tests/test_stage2_strata_host.py::TestUiCopy.

@@ -1,0 +1,2 @@
+# Never convert line endings: the STRATA UI files are verified by SHA-256 and must stay byte-identical on every checkout.
+* -text

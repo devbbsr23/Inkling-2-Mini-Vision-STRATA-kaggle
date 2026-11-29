@@ -1,0 +1,1 @@
+ssh YOUR_SSH_ALIAS cat /kaggle/temp/strata-home/PATH-TO/api_key

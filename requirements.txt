@@ -1,0 +1,3 @@
+# STRATA + Windows SQLite integration: NO third-party packages.
+# Everything uses the Python standard library (3.11 or newer; SQLite with FTS5, which the python.org Windows build includes).
+# A virtual environment is recommended but needs no installs:  python -m venv .venv
