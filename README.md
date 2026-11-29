@@ -39,4 +39,7 @@ Browser -> http://127.0.0.1:18100/strata/   (Chat Manager, Windows, login + CSRF
 ## Never in this repo
 `api_key_view_command_for_me.txt`, `auth.json`, any `*.db`/`-wal`/`-shm`, database backups, `.venv`, logs. See `.gitignore` and [docs/SECURITY.md](docs/SECURITY.md).
 
-The STRATA UI is MIT-licensed (see `docs/STRATA_LICENSE_MIT.txt`). No license is chosen yet for the rest of this repo - add one before making it public.
+## Upstream project and licensing
+This project builds on **STRATA** by [Niko1221](https://github.com/niko1221) and the Strata contributors: <https://github.com/niko1221/strata> (MIT). It is an unofficial, independent integration, not affiliated with or endorsed by the upstream project. See [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md).
+
+The STRATA UI files are MIT-licensed; the upstream licence is kept in [docs/STRATA_LICENSE_MIT.txt](docs/STRATA_LICENSE_MIT.txt). The rest of this repository has no licence file yet.
