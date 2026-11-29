@@ -36,6 +36,11 @@ Browser -> http://127.0.0.1:18100/strata/   (Chat Manager, Windows, login + CSRF
 | `tools/check_openai_endpoint.py` | verifies an OpenAI-compatible endpoint |
 | `docs/` | install/restore, updating, security, OpenAI API |
 
+## Screenshot
+The STRATA **Monitor** tab, served from Windows at `http://127.0.0.1:18100/strata/#monitor` while the Kaggle model (Inkling-2-Mini SQ-20, 128K context) is generating: live speed, GPU load, VRAM, temperature, power, PCIe and CPU.
+
+![STRATA Monitor tab served at 127.0.0.1:18100/strata/#monitor, showing the model generating at 29.8 tokens/s with GPU, VRAM, power and CPU graphs](docs/images/strata-monitor.jpg)
+
 ## Never in this repo
 `api_key_view_command_for_me.txt`, `auth.json`, any `*.db`/`-wal`/`-shm`, database backups, `.venv`, logs. See `.gitignore` and [docs/SECURITY.md](docs/SECURITY.md).
 
